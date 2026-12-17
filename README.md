@@ -539,6 +539,7 @@ open dist/OneClip.app
 - [Ollama](https://ollama.ai/) - 本地 AI 模型运行环境
 - [capcap](https://github.com/realskyrin/capcap) - macOS 截图工具
 - [QuickRecorder](https://github.com/lihaoyun6/QuickRecorder) -基于 ScreenCapture Kit 的轻量化多功能 macOS 录屏工具
+- [InputGuard](https://github.com/lorsque-sir/InputSwitch)
 
 感谢所有用户的支持和反馈！🎉
   
